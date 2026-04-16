@@ -4,7 +4,6 @@ import { Inter } from "next/font/google";
 import { Public_Sans } from "next/font/google";
 import "./globals.css";
 import { ServiceWrapper } from "@/components/ServiceWrapper";
-import Tag from "@/tag/Tag";
 
 const halant = Halant({
   variable: "--font-halant",  subsets: ["latin"],
@@ -51,7 +50,7 @@ export default function RootLayout({
         <body
           className={`${halant.variable} ${inter.variable} ${publicSans.variable} antialiased`}
         >
-          <Tag />
+          
           {children}
         
         <script
